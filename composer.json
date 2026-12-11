@@ -4,5 +4,8 @@
     },
     "scripts": {
         "stan": "phpstan analyse --memory-limit=1G"
+    },
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.12"
     }
 }
