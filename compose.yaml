@@ -4,7 +4,7 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./src:/var/www/html
+      - ./:/var/www
     environment:
       DB_HOST: db
       DB_NAME: ${MYSQL_DATABASE}
