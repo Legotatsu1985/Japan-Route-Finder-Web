@@ -8,5 +8,6 @@ jobs:
             - uses: shivammathur/setup-php@v2
               with:
                   php-version: '8.5'
+                  extensions: gd, zip, fileinfo
             - run: composer install --no-progress
             - run: vendor/bin/phpstan analyse --no-progress
