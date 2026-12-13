@@ -15,5 +15,10 @@
             $url = $this->serviceEndpointURL . '/v4/spreadsheets/' . $this->sheetId . '?key=' . $this->apiKey;
             return fetchAPI($url);
         }
+
+        public function getSheetData(string $sheetName, string $range): mixed {
+            $url = $this->serviceEndpointURL . '/v4/spreadsheets/' . $this->sheetId . '/values/' . urlencode($sheetName . '!' . $range) . '?key=' . $this->apiKey;
+            return fetchAPI($url);
+        }
     }
 ?>
