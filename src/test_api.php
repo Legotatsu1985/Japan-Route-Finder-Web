@@ -32,6 +32,7 @@
         // var_dump($frozenRowCount);
         // echo "<br>";
 
+        $destination = '';
         $routeStrItem = [];
         if (isset($_POST['simbrief_id']) && !empty($_POST['simbrief_id'])) {
             $simbriefId = $_POST['simbrief_id'];
