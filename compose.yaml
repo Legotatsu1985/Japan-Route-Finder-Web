@@ -4,12 +4,14 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./src:/var/www/html
+      - ./:/var/www
     environment:
       DB_HOST: db
       DB_NAME: ${MYSQL_DATABASE}
       DB_USER: ${MYSQL_USER}
       DB_PASSWORD: ${MYSQL_PASSWORD}
+      SHEET_ID: ${SHEET_ID}
+      GOOGLE_SHEETS_API_KEY: ${GOOGLE_SHEETS_API_KEY}
     depends_on:
       db:
         condition: service_healthy

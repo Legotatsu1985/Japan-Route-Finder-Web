@@ -1,3 +1,13 @@
+<?php
+    require_once __DIR__ . '/auth/login_state.php';
+    require_once __DIR__ . '/util/functions.php';
+    $user = $_SESSION['login'];
+    if (empty($user)) {
+        echo '<p class="error_msg">ログインしてください。</p>';
+        exit;
+    }
+    $_SESSION['token'] = generateToken();
+?>
 <!DOCTYPE html>
 <html lang="ja">
     <head>
@@ -8,7 +18,6 @@
     <body>
         <header>
             <h1>Japan-Route-Finder-Web</h1>
-            <a href="admin/admin.php" class="link_button">管理者用ページ</a>
         </header>
         <main>
             <form action="search.php" method="get">
