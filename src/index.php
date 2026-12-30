@@ -1,7 +1,7 @@
 <?php
     require_once __DIR__ . '/auth/login_state.php';
     require_once __DIR__ . '/util/functions.php';
-    $user = $_SESSION['login'];
+    $user = $_SESSION['user_id'];
     if (empty($user)) {
         echo '<p class="error_msg">ログインしてください。</p>';
         exit;
