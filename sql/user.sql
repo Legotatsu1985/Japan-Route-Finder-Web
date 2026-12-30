@@ -10,5 +10,5 @@ create table users (
 
 -- 仮のユーザーデータ
 insert into users (username, password, user_type_id, simbrief_id) values
-    ('root', 'password', 1, NULL),
-    ('legotatsu1985', 'fn2187', 2, 633326);
+    ('root', '$2y$12$Y7TEFRJ5bHnzDaA2UO8DBOKz6pPoUjvdpg/tlVB63a0a2kRnaMflC', 1, NULL), -- password
+    ('legotatsu1985', '$2y$12$ZLC9iAJT9k8TUst6Gh1C5OAxGqi07iYavXaAZCSQ5W.35J5hNcu1a', 2, 633326); -- fn2187
