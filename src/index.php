@@ -19,6 +19,7 @@
     <body>
         <header>
             <h1>Japan-Route-Finder-Web</h1>
+            <p><a href="auth/logout.php">ログアウト</a></p>
         </header>
         <main>
             <form action="search.php" method="get">

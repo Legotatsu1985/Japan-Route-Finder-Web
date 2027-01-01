@@ -3,4 +3,12 @@
 body {
     color: #ffffff;
     background-color: #1f1f1f;
+    header {
+        h1, p {
+            margin: 0;
+            padding: 0;
+        }
+        /* 横並びにする */
+        display: flex;
+    }
 }
